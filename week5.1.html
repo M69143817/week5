@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="แบบฟอร์มใหญ่มากๆ" content="width=device-width, initial-scale=1.0">
+    <title>แบบฟอร์ใหญ่ๆมากร่วมอบรม</title>
+<form>
+    <form action="longin.php"method="get">
+        ชื่อ-นามสกุล:<input type="text" name="user" id="user " rquired><br>
+        อีเมล:<input tyep="text" name="text" id="text" rquired><br>
+        เบอร์โทรศัพท์:<input type="text" name="phone" id="phone" rquired><br>
+           <select name="รอบเข้าใหญ่ๆ" id="nation">
+            <option value="9:00">เช้า</option>
+            <option value="13:00">บ่าย</option>
+             <fieldset>
+        <legend>หัวข้อที่สนใจอบรม (เลือกได้มากกว่า 1 ข้อ)</legend>
+        <input type="checkbox" id="html" name="topic" value="html">
+        <label for="html">สไปร์</label><br>
+
+        <input type="checkbox" id="css" name="topic" value="css">
+        <label for="css">โค้ก</label><br>
+
+        <input type="checkbox" id="js" name="topic" value="javascript">
+        <label for="js">แปปซี่</label><br>
+
+        <input type="checkbox" id="design" name="topic" value="design">
+        <label for="design">แฟนต้า</label>
+        <div class="group">
+        <label class="title" for="comment">ความคิดเห็น</label>
+     <textarea id="comment" name="comment" rows="4"
+            placeholder="พิมพ์ความคิดเห็นของคุณที่นี่"></textarea>
+</div>
+
+</fieldset>
+        </select>
+        วันที่ : <input type="date" name="day" id="day"required> <br>
+        เพศ : 
+        <input type="radio" name="sex" id="valre=0">ชาย
+        <input type="radio" name="sex" id="vaue=1">หญิง <br>
+        <input type="submit" value="ส่งข้อมูล">
+        <input type="reset" value="ล้างข้อมูล">
+       
+    </form>
+</head>
+<body>
+    
+</body>
+</html>
